@@ -7,7 +7,7 @@
 | **Epic** | [HBV2-3](https://kira-dev-freelancer.atlassian.net/browse/HBV2-3) |
 | **Sprint** | Sprint 4 — P2: Multi-Role Web Portal & Mobile Customer Flows (04/01 – 17/01/2027) |
 | **Loại / Ưu tiên / SP** | `Bug` · `Highest` · `8 SP` |
-| **Trạng thái** | `To Do` |
+| **Trạng thái** | `Done` |
 | **Thành phần (Repo)** | `hotel-booking-app` |
 | **Lỗi BA liên quan** | `BUG-APP-04`, `BUG-APP-05`, `BUG-APP-06`, `BUG-APP-07`, `BUG-APP-08`, `BUG-APP-15` |
 | **Nhánh Git đề xuất** | `fix/p2-app-02` (tách từ `develop`) |

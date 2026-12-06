@@ -9,9 +9,9 @@
 | **Sprint 1 — P0: Security, Git Sync, Flyway & Docker** | [HBV2-1](https://kira-dev-freelancer.atlassian.net/browse/HBV2-1) | `8` | `42 SP` | `8 / 8 (DONE)` |
 | **Sprint 2 — P1: MinIO, Anti-Overbooking & Payment/Refund** | [HBV2-2](https://kira-dev-freelancer.atlassian.net/browse/HBV2-2) | `7` | `47 SP` | `7 / 7 (DONE)` |
 | **Sprint 3 — P2: BE High-Impact & Client Foundation** | [HBV2-3](https://kira-dev-freelancer.atlassian.net/browse/HBV2-3) | `7` | `44 SP` | `7 / 7 (DONE)` |
-| **Sprint 4 — P2: Multi-Role Web Portal & Mobile Customer Flows** | [HBV2-3](https://kira-dev-freelancer.atlassian.net/browse/HBV2-3) | `7` | `50 SP` | `0 / 7` |
+| **Sprint 4 — P2: Multi-Role Web Portal & Mobile Customer Flows** | [HBV2-3](https://kira-dev-freelancer.atlassian.net/browse/HBV2-3) | `7` | `50 SP` | `7 / 7 (DONE)` |
 | **Sprint 5 — P3: Testcontainers (>=75%), Observability & CI/CD** | [HBV2-4](https://kira-dev-freelancer.atlassian.net/browse/HBV2-4) | `4` | `26 SP` | `0 / 4` |
-| **TỔNG CỘNG** | **P0 → P3** | **33 tasks** | **209 SP** | **`22 / 33` (66.7%)** |
+| **TỔNG CỘNG** | **P0 → P3** | **33 tasks** | **209 SP** | **`29 / 33` (87.9%)** |
 
 ---
 
@@ -62,13 +62,13 @@
 
 | Trạng thái | Mã Task | Jira | Loại | Priority | SP | Thành phần | Lỗi BA giải quyết | Chi tiết |
 | :---: | :---: | :---: | :---: | :---: | :---: | :--- | :--- | :--- |
-| `[ ]` | **P2-FE-02** | [HBV2-27](https://kira-dev-freelancer.atlassian.net/browse/HBV2-27) | `Bug` | `Highest` | `8` | `hotel-booking-fe` | `BUG-FE-03`, `BUG-FE-04`, `BUG-FE-07`, `BUG-FE-08`, `BUG-FE-09`, `BUG-FE-10` | [P2-FE-02](sprint-4-p2/P2-FE-02_HBV2-27.md) — Đồng bộ Web FE với API /api/v1: Sửa Endpoints lệch, Nối nút Booking, Phân trang & Upload MinIO |
-| `[ ]` | **P2-FE-03A** | [HBV2-28](https://kira-dev-freelancer.atlassian.net/browse/HBV2-28) | `Story` | `High` | `8` | `hotel-booking-fe` | `BUG-FE-11` | [P2-FE-03A](sprint-4-p2/P2-FE-03A_HBV2-28.md) — Hoàn thiện Web Admin Portal (/admin/*): Duyệt KS, Voucher toàn sàn, Đối soát Refund & Audit Logs |
-| `[ ]` | **P2-FE-03B** | [HBV2-29](https://kira-dev-freelancer.atlassian.net/browse/HBV2-29) | `Story` | `High` | `8` | `hotel-booking-fe` | `BUG-FE-09`, `BUG-FE-11`, `BUG-FE-14` | [P2-FE-03B](sprint-4-p2/P2-FE-03B_HBV2-29.md) — Hoàn thiện Web Host/Manager Portal (/manager/*): KPI Dashboard, CRUD KS/Phòng/Nhân sự, Voucher & Review |
-| `[ ]` | **P2-FE-03C** | [HBV2-30](https://kira-dev-freelancer.atlassian.net/browse/HBV2-30) | `Story` | `High` | `5` | `hotel-booking-fe` | `BUG-FE-11`, `BUG-FE-14`, `BUG-FE-15` | [P2-FE-03C](sprint-4-p2/P2-FE-03C_HBV2-30.md) — Xây dựng Web Receptionist Portal (/reception/*): Lịch Check-in/out, Quét QR, No-Show & Responsive UX |
-| `[ ]` | **P2-APP-02** | [HBV2-31](https://kira-dev-freelancer.atlassian.net/browse/HBV2-31) | `Bug` | `Highest` | `8` | `hotel-booking-app` | `BUG-APP-04`, `BUG-APP-05`, `BUG-APP-06`, `BUG-APP-07`, `BUG-APP-08`, `BUG-APP-15` | [P2-APP-02](sprint-4-p2/P2-APP-02_HBV2-31.md) — Đồng bộ Contract v2.0 trên Mobile: Ảnh MinIO, Pagination 0-based, Search, ResetPassword & GPS Fallback |
-| `[ ]` | **P2-APP-03** | [HBV2-32](https://kira-dev-freelancer.atlassian.net/browse/HBV2-32) | `Story` | `Highest` | `8` | `hotel-booking-app` | `BUG-APP-03`, `BUG-APP-10`, `BUG-APP-15` | [P2-APP-03](sprint-4-p2/P2-APP-03_HBV2-32.md) — Chuẩn hóa Luồng Booking, Áp Voucher, ZaloPay Deep Link/Polling, Hủy phòng hoàn tiền & QR Offline |
-| `[ ]` | **P2-APP-04** | [HBV2-33](https://kira-dev-freelancer.atlassian.net/browse/HBV2-33) | `Task` | `High` | `5` | `hotel-booking-app` | `BUG-APP-11`, `BUG-APP-13`, `BUG-APP-14`, `BUG-APP-16` | [P2-APP-04](sprint-4-p2/P2-APP-04_HBV2-33.md) — Tích hợp FCM Foreground/Background, Notification Center, Logout sạch & Dọn Memory Leaks |
+| `[x]` | **P2-FE-02** | [HBV2-27](https://kira-dev-freelancer.atlassian.net/browse/HBV2-27) | `Bug` | `Highest` | `8` | `hotel-booking-fe` | `BUG-FE-03`, `BUG-FE-04`, `BUG-FE-07`, `BUG-FE-08`, `BUG-FE-09`, `BUG-FE-10` | [P2-FE-02](sprint-4-p2/P2-FE-02_HBV2-27.md) — Đồng bộ Web FE với API /api/v1: Sửa Endpoints lệch, Nối nút Booking, Phân trang & Upload MinIO |
+| `[x]` | **P2-FE-03A** | [HBV2-28](https://kira-dev-freelancer.atlassian.net/browse/HBV2-28) | `Story` | `High` | `8` | `hotel-booking-fe` | `BUG-FE-11` | [P2-FE-03A](sprint-4-p2/P2-FE-03A_HBV2-28.md) — Hoàn thiện Web Admin Portal (/admin/*): Duyệt KS, Voucher toàn sàn, Đối soát Refund & Audit Logs |
+| `[x]` | **P2-FE-03B** | [HBV2-29](https://kira-dev-freelancer.atlassian.net/browse/HBV2-29) | `Story` | `High` | `8` | `hotel-booking-fe` | `BUG-FE-09`, `BUG-FE-11`, `BUG-FE-14` | [P2-FE-03B](sprint-4-p2/P2-FE-03B_HBV2-29.md) — Hoàn thiện Web Host/Manager Portal (/manager/*): KPI Dashboard, CRUD KS/Phòng/Nhân sự, Voucher & Review |
+| `[x]` | **P2-FE-03C** | [HBV2-30](https://kira-dev-freelancer.atlassian.net/browse/HBV2-30) | `Story` | `High` | `5` | `hotel-booking-fe` | `BUG-FE-11`, `BUG-FE-14`, `BUG-FE-15` | [P2-FE-03C](sprint-4-p2/P2-FE-03C_HBV2-30.md) — Xây dựng Web Receptionist Portal (/reception/*): Lịch Check-in/out, Quét QR, No-Show & Responsive UX |
+| `[x]` | **P2-APP-02** | [HBV2-31](https://kira-dev-freelancer.atlassian.net/browse/HBV2-31) | `Bug` | `Highest` | `8` | `hotel-booking-app` | `BUG-APP-04`, `BUG-APP-05`, `BUG-APP-06`, `BUG-APP-07`, `BUG-APP-08`, `BUG-APP-15` | [P2-APP-02](sprint-4-p2/P2-APP-02_HBV2-31.md) — Đồng bộ Contract v2.0 trên Mobile: Ảnh MinIO, Pagination 0-based, Search, ResetPassword & GPS Fallback |
+| `[x]` | **P2-APP-03** | [HBV2-32](https://kira-dev-freelancer.atlassian.net/browse/HBV2-32) | `Story` | `Highest` | `8` | `hotel-booking-app` | `BUG-APP-03`, `BUG-APP-10`, `BUG-APP-15` | [P2-APP-03](sprint-4-p2/P2-APP-03_HBV2-32.md) — Chuẩn hóa Luồng Booking, Áp Voucher, ZaloPay Deep Link/Polling, Hủy phòng hoàn tiền & QR Offline |
+| `[x]` | **P2-APP-04** | [HBV2-33](https://kira-dev-freelancer.atlassian.net/browse/HBV2-33) | `Task` | `High` | `5` | `hotel-booking-app` | `BUG-APP-11`, `BUG-APP-13`, `BUG-APP-14`, `BUG-APP-16` | [P2-APP-04](sprint-4-p2/P2-APP-04_HBV2-33.md) — Tích hợp FCM Foreground/Background, Notification Center, Logout sạch & Dọn Memory Leaks |
 
 ---
 
