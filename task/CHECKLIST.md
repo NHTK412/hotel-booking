@@ -10,8 +10,8 @@
 | **Sprint 2 — P1: MinIO, Anti-Overbooking & Payment/Refund** | [HBV2-2](https://kira-dev-freelancer.atlassian.net/browse/HBV2-2) | `7` | `47 SP` | `7 / 7 (DONE)` |
 | **Sprint 3 — P2: BE High-Impact & Client Foundation** | [HBV2-3](https://kira-dev-freelancer.atlassian.net/browse/HBV2-3) | `7` | `44 SP` | `7 / 7 (DONE)` |
 | **Sprint 4 — P2: Multi-Role Web Portal & Mobile Customer Flows** | [HBV2-3](https://kira-dev-freelancer.atlassian.net/browse/HBV2-3) | `7` | `50 SP` | `7 / 7 (DONE)` |
-| **Sprint 5 — P3: Testcontainers (>=75%), Observability & CI/CD** | [HBV2-4](https://kira-dev-freelancer.atlassian.net/browse/HBV2-4) | `4` | `26 SP` | `0 / 4` |
-| **TỔNG CỘNG** | **P0 → P3** | **33 tasks** | **209 SP** | **`29 / 33` (87.9%)** |
+| **Sprint 5 — P3: Testcontainers (>=75%), Observability & CI/CD** | [HBV2-4](https://kira-dev-freelancer.atlassian.net/browse/HBV2-4) | `4` | `26 SP` | `4 / 4 (DONE)` |
+| **TỔNG CỘNG** | **P0 → P3** | **33 tasks** | **209 SP** | **`33 / 33` (100%)** |
 
 ---
 
@@ -76,7 +76,7 @@
 
 | Trạng thái | Mã Task | Jira | Loại | Priority | SP | Thành phần | Lỗi BA giải quyết | Chi tiết |
 | :---: | :---: | :---: | :---: | :---: | :---: | :--- | :--- | :--- |
-| `[ ]` | **P3-01** | [HBV2-34](https://kira-dev-freelancer.atlassian.net/browse/HBV2-34) | `Task` | `Highest` | `8` | `hotel-booking-be` | `BUG-BE-21` | [P3-01](sprint-5-p3/P3-01_HBV2-34.md) — Backend Testcontainers Suite (MySQL + Redis + MinIO), 4 Kịch bản Concurrency/Webhook & JaCoCo >= 75% |
-| `[ ]` | **P3-02** | [HBV2-35](https://kira-dev-freelancer.atlassian.net/browse/HBV2-35) | `Task` | `High` | `8` | `hotel-booking-fe`, `hotel-booking-app` | `BUG-FE-13`, `BUG-APP-12` | [P3-02](sprint-5-p3/P3-02_HBV2-35.md) — Web FE Tests (Vitest + RTL + Playwright E2E) & Mobile App Tests (Flutter Unit/Widget) |
-| `[ ]` | **P3-03** | [HBV2-36](https://kira-dev-freelancer.atlassian.net/browse/HBV2-36) | `Task` | `High` | `5` | `hotel-booking-be` | `BUG-BE-26` | [P3-03](sprint-5-p3/P3-03_HBV2-36.md) — Observability: Spring Boot Actuator, JSON Structured Logging (Trace ID) & PII Masking |
-| `[ ]` | **P3-04** | [HBV2-37](https://kira-dev-freelancer.atlassian.net/browse/HBV2-37) | `Task` | `High` | `5` | `hotel-booking` (root) / `hotel-booking-be` | `BUG-FE-13` | [P3-04](sprint-5-p3/P3-04_HBV2-37.md) — GitHub Actions CI/CD (BE/FE/App), Dockerfile Nginx FE & Kiểm định SLA / Backup RTO-RPO |
+| `[x]` | **P3-01** | [HBV2-34](https://kira-dev-freelancer.atlassian.net/browse/HBV2-34) | `Task` | `Highest` | `8` | `hotel-booking-be` | `BUG-BE-21` | [P3-01](sprint-5-p3/P3-01_HBV2-34.md) — Backend Testcontainers Suite (MySQL + Redis + MinIO), 4 Kịch bản Concurrency/Webhook & JaCoCo >= 75% |
+| `[x]` | **P3-02** | [HBV2-35](https://kira-dev-freelancer.atlassian.net/browse/HBV2-35) | `Task` | `High` | `8` | `hotel-booking-fe`, `hotel-booking-app` | `BUG-FE-13`, `BUG-APP-12` | [P3-02](sprint-5-p3/P3-02_HBV2-35.md) — Web FE Tests (Vitest + RTL + Playwright E2E) & Mobile App Tests (Flutter Unit/Widget) |
+| `[x]` | **P3-03** | [HBV2-36](https://kira-dev-freelancer.atlassian.net/browse/HBV2-36) | `Task` | `High` | `5` | `hotel-booking-be` | `BUG-BE-26` | [P3-03](sprint-5-p3/P3-03_HBV2-36.md) — Observability: Spring Boot Actuator, JSON Structured Logging (Trace ID) & PII Masking |
+| `[x]` | **P3-04** | [HBV2-37](https://kira-dev-freelancer.atlassian.net/browse/HBV2-37) | `Task` | `High` | `5` | `hotel-booking` (root) / `hotel-booking-be` | `BUG-FE-13` | [P3-04](sprint-5-p3/P3-04_HBV2-37.md) — GitHub Actions CI/CD (BE/FE/App), Dockerfile Nginx FE & Kiểm định SLA / Backup RTO-RPO |
