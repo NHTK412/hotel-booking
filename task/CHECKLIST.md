@@ -7,11 +7,11 @@
 | Sprint | Phase / Epic | Số Task | Story Points | Trạng thái |
 | :--- | :---: | :---: | :---: | :---: |
 | **Sprint 1 — P0: Security, Git Sync, Flyway & Docker** | [HBV2-1](https://kira-dev-freelancer.atlassian.net/browse/HBV2-1) | `8` | `42 SP` | `8 / 8 (DONE)` |
-| **Sprint 2 — P1: MinIO, Anti-Overbooking & Payment/Refund** | [HBV2-2](https://kira-dev-freelancer.atlassian.net/browse/HBV2-2) | `7` | `47 SP` | `0 / 7` |
+| **Sprint 2 — P1: MinIO, Anti-Overbooking & Payment/Refund** | [HBV2-2](https://kira-dev-freelancer.atlassian.net/browse/HBV2-2) | `7` | `47 SP` | `7 / 7 (DONE)` |
 | **Sprint 3 — P2: BE High-Impact & Client Foundation** | [HBV2-3](https://kira-dev-freelancer.atlassian.net/browse/HBV2-3) | `7` | `44 SP` | `0 / 7` |
 | **Sprint 4 — P2: Multi-Role Web Portal & Mobile Customer Flows** | [HBV2-3](https://kira-dev-freelancer.atlassian.net/browse/HBV2-3) | `7` | `50 SP` | `0 / 7` |
 | **Sprint 5 — P3: Testcontainers (>=75%), Observability & CI/CD** | [HBV2-4](https://kira-dev-freelancer.atlassian.net/browse/HBV2-4) | `4` | `26 SP` | `0 / 4` |
-| **TỔNG CỘNG** | **P0 → P3** | **33 tasks** | **209 SP** | **`8 / 33` (24.2%)** |
+| **TỔNG CỘNG** | **P0 → P3** | **33 tasks** | **209 SP** | **`15 / 33` (45.5%)** |
 
 ---
 
@@ -34,13 +34,13 @@
 
 | Trạng thái | Mã Task | Jira | Loại | Priority | SP | Thành phần | Lỗi BA giải quyết | Chi tiết |
 | :---: | :---: | :---: | :---: | :---: | :---: | :--- | :--- | :--- |
-| `[ ]` | **P1-01** | [HBV2-13](https://kira-dev-freelancer.atlassian.net/browse/HBV2-13) | `Task` | `Highest` | `8` | `hotel-booking-be` | `BUG-BE-11`, `BUG-BE-15`, `BUG-BE-16`, `BUG-BE-26` | [P1-01](sprint-2-p1/P1-01_HBV2-13.md) — Triển khai MinIO Object Storage thay Cloudinary, Media Lifecycle (V3) & Fix CRUD Ảnh |
-| `[ ]` | **P1-02** | [HBV2-14](https://kira-dev-freelancer.atlassian.net/browse/HBV2-14) | `Task` | `Highest` | `8` | `hotel-booking-be` | `BUG-BE-07` | [P1-02](sprint-2-p1/P1-02_HBV2-14.md) — Chống Overbooking bằng Pessimistic Lock (SELECT ... FOR UPDATE SKIP LOCKED) |
-| `[ ]` | **P1-03** | [HBV2-15](https://kira-dev-freelancer.atlassian.net/browse/HBV2-15) | `Bug` | `Highest` | `5` | `hotel-booking-be` | `BUG-BE-08`, `BUG-BE-19` | [P1-03](sprint-2-p1/P1-03_HBV2-15.md) — Chuẩn hóa giờ 14:00/12:00, Hold 15 phút, ShedLock (V5) & Fix Bug Cron/Report |
-| `[ ]` | **P1-04** | [HBV2-16](https://kira-dev-freelancer.atlassian.net/browse/HBV2-16) | `Task` | `Highest` | `5` | `hotel-booking-be` | `BUG-BE-10` | [P1-04](sprint-2-p1/P1-04_HBV2-16.md) — Khóa Booking State Machine (7 trạng thái) & Payment State Machine (V2) |
-| `[ ]` | **P1-05** | [HBV2-17](https://kira-dev-freelancer.atlassian.net/browse/HBV2-17) | `Story` | `High` | `5` | `hotel-booking-be` | `BUG-BE-10` | [P1-05](sprint-2-p1/P1-05_HBV2-17.md) — Triển khai Chính sách Hủy theo bậc (Tiered Refund Policy) & Module Hoàn tiền |
-| `[ ]` | **P1-06** | [HBV2-18](https://kira-dev-freelancer.atlassian.net/browse/HBV2-18) | `Task` | `Highest` | `8` | `hotel-booking-be` | `BUG-BE-05`, `BUG-BE-06`, `BUG-BE-24`, `BUG-BE-26` | [P1-06](sprint-2-p1/P1-06_HBV2-18.md) — Payment Strategy Pattern, ZaloPay Idempotency & Bảo vệ Late Webhook |
-| `[ ]` | **P1-07** | [HBV2-19](https://kira-dev-freelancer.atlassian.net/browse/HBV2-19) | `Task` | `High` | `8` | `hotel-booking-be` | `BUG-BE-09`, `BUG-BE-18`, `BUG-BE-20`, `BUG-BE-22`, `BUG-BE-23`, `BUG-BE-26` | [P1-07](sprint-2-p1/P1-07_HBV2-19.md) — Chuẩn hóa BigDecimal, discountPercent (0-100%), PagedResponse (0-based) & Tối ưu Query |
+| `[x]` | **P1-01** | [HBV2-13](https://kira-dev-freelancer.atlassian.net/browse/HBV2-13) | `Task` | `Highest` | `8` | `hotel-booking-be` | `BUG-BE-11`, `BUG-BE-15`, `BUG-BE-16`, `BUG-BE-26` | [P1-01](sprint-2-p1/P1-01_HBV2-13.md) — Triển khai MinIO Object Storage thay Cloudinary, Media Lifecycle (V3) & Fix CRUD Ảnh |
+| `[x]` | **P1-02** | [HBV2-14](https://kira-dev-freelancer.atlassian.net/browse/HBV2-14) | `Task` | `Highest` | `8` | `hotel-booking-be` | `BUG-BE-07` | [P1-02](sprint-2-p1/P1-02_HBV2-14.md) — Chống Overbooking bằng Pessimistic Lock (SELECT ... FOR UPDATE SKIP LOCKED) |
+| `[x]` | **P1-03** | [HBV2-15](https://kira-dev-freelancer.atlassian.net/browse/HBV2-15) | `Bug` | `Highest` | `5` | `hotel-booking-be` | `BUG-BE-08`, `BUG-BE-19` | [P1-03](sprint-2-p1/P1-03_HBV2-15.md) — Chuẩn hóa giờ 14:00/12:00, Hold 15 phút, ShedLock (V5) & Fix Bug Cron/Report |
+| `[x]` | **P1-04** | [HBV2-16](https://kira-dev-freelancer.atlassian.net/browse/HBV2-16) | `Task` | `Highest` | `5` | `hotel-booking-be` | `BUG-BE-10` | [P1-04](sprint-2-p1/P1-04_HBV2-16.md) — Khóa Booking State Machine (7 trạng thái) & Payment State Machine (V2) |
+| `[x]` | **P1-05** | [HBV2-17](https://kira-dev-freelancer.atlassian.net/browse/HBV2-17) | `Story` | `High` | `5` | `hotel-booking-be` | `BUG-BE-10` | [P1-05](sprint-2-p1/P1-05_HBV2-17.md) — Triển khai Chính sách Hủy theo bậc (Tiered Refund Policy) & Module Hoàn tiền |
+| `[x]` | **P1-06** | [HBV2-18](https://kira-dev-freelancer.atlassian.net/browse/HBV2-18) | `Task` | `Highest` | `8` | `hotel-booking-be` | `BUG-BE-05`, `BUG-BE-06`, `BUG-BE-24`, `BUG-BE-26` | [P1-06](sprint-2-p1/P1-06_HBV2-18.md) — Payment Strategy Pattern, ZaloPay Idempotency & Bảo vệ Late Webhook |
+| `[x]` | **P1-07** | [HBV2-19](https://kira-dev-freelancer.atlassian.net/browse/HBV2-19) | `Task` | `High` | `8` | `hotel-booking-be` | `BUG-BE-09`, `BUG-BE-18`, `BUG-BE-20`, `BUG-BE-22`, `BUG-BE-23`, `BUG-BE-26` | [P1-07](sprint-2-p1/P1-07_HBV2-19.md) — Chuẩn hóa BigDecimal, discountPercent (0-100%), PagedResponse (0-based) & Tối ưu Query |
 
 ---
 
