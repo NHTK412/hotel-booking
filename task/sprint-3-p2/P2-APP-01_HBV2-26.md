@@ -7,7 +7,7 @@
 | **Epic** | [HBV2-3](https://kira-dev-freelancer.atlassian.net/browse/HBV2-3) |
 | **Sprint** | Sprint 3 — P2: BE High-Impact & Client Foundation (21/12/2026 – 03/01/2027) |
 | **Loại / Ưu tiên / SP** | `Task` · `High` · `8 SP` |
-| **Trạng thái** | `To Do` |
+| **Trạng thái** | `Done` |
 | **Thành phần (Repo)** | `hotel-booking-app` |
 | **Lỗi BA liên quan** | `BUG-APP-01`, `BUG-APP-09`, `BUG-APP-11`, `BUG-APP-12`, `BUG-APP-14` |
 | **Nhánh Git đề xuất** | `feat/p2-app-01` (tách từ `develop`) |
@@ -27,5 +27,5 @@
 5. Hoàn thiện cấu hình quyền & URL schemes cho iOS (`Location`, `Photo Library`, `hotelbooking`, `zalopay`, `zalo`, Maps Key) và release signing config chuẩn cho Android.
 
 ## Tiêu chí nghiệm thu (DoD)
-- [ ] `flutter analyze` đạt 0 errors; toàn bộ gọi mạng đi qua 1 Dio Singleton.
-- [ ] Refresh token tự động chạy mượt khi gặp `401`; parse JSON với trạng thái mới hoặc trường null không crash.
+- [x] `flutter analyze` đạt 0 errors; toàn bộ gọi mạng đi qua 1 Dio Singleton.
+- [x] Refresh token tự động chạy mượt khi gặp `401`; parse JSON với trạng thái mới hoặc trường null không crash.

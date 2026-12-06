@@ -8,10 +8,10 @@
 | :--- | :---: | :---: | :---: | :---: |
 | **Sprint 1 — P0: Security, Git Sync, Flyway & Docker** | [HBV2-1](https://kira-dev-freelancer.atlassian.net/browse/HBV2-1) | `8` | `42 SP` | `8 / 8 (DONE)` |
 | **Sprint 2 — P1: MinIO, Anti-Overbooking & Payment/Refund** | [HBV2-2](https://kira-dev-freelancer.atlassian.net/browse/HBV2-2) | `7` | `47 SP` | `7 / 7 (DONE)` |
-| **Sprint 3 — P2: BE High-Impact & Client Foundation** | [HBV2-3](https://kira-dev-freelancer.atlassian.net/browse/HBV2-3) | `7` | `44 SP` | `0 / 7` |
+| **Sprint 3 — P2: BE High-Impact & Client Foundation** | [HBV2-3](https://kira-dev-freelancer.atlassian.net/browse/HBV2-3) | `7` | `44 SP` | `7 / 7 (DONE)` |
 | **Sprint 4 — P2: Multi-Role Web Portal & Mobile Customer Flows** | [HBV2-3](https://kira-dev-freelancer.atlassian.net/browse/HBV2-3) | `7` | `50 SP` | `0 / 7` |
 | **Sprint 5 — P3: Testcontainers (>=75%), Observability & CI/CD** | [HBV2-4](https://kira-dev-freelancer.atlassian.net/browse/HBV2-4) | `4` | `26 SP` | `0 / 4` |
-| **TỔNG CỘNG** | **P0 → P3** | **33 tasks** | **209 SP** | **`15 / 33` (45.5%)** |
+| **TỔNG CỘNG** | **P0 → P3** | **33 tasks** | **209 SP** | **`22 / 33` (66.7%)** |
 
 ---
 
@@ -48,13 +48,13 @@
 
 | Trạng thái | Mã Task | Jira | Loại | Priority | SP | Thành phần | Lỗi BA giải quyết | Chi tiết |
 | :---: | :---: | :---: | :---: | :---: | :---: | :--- | :--- | :--- |
-| `[ ]` | **P2-BE-01** | [HBV2-20](https://kira-dev-freelancer.atlassian.net/browse/HBV2-20) | `Story` | `High` | `8` | `hotel-booking-be` | Nâng cấp v2.0 (SRS/Roadmap) | [P2-BE-01](sprint-3-p2/P2-BE-01_HBV2-20.md) — Xây dựng Module Voucher / Promotion (Platform & Accommodation + Atomic Quota) |
-| `[ ]` | **P2-BE-02** | [HBV2-21](https://kira-dev-freelancer.atlassian.net/browse/HBV2-21) | `Story` | `Medium` | `5` | `hotel-booking-be` | Nâng cấp v2.0 (SRS/Roadmap) | [P2-BE-02](sprint-3-p2/P2-BE-02_HBV2-21.md) — Xây dựng Module Notification History (DB + FCM + API Read/Unread) |
-| `[ ]` | **P2-BE-03** | [HBV2-22](https://kira-dev-freelancer.atlassian.net/browse/HBV2-22) | `Story` | `High` | `5` | `hotel-booking-be` | `BUG-BE-20` | [P2-BE-03](sprint-3-p2/P2-BE-03_HBV2-22.md) — Xây dựng Immutable Audit Log (V4) & Chuẩn hóa Soft Delete (deletedAt/deletedBy) |
-| `[ ]` | **P2-BE-04** | [HBV2-23](https://kira-dev-freelancer.atlassian.net/browse/HBV2-23) | `Task` | `High` | `5` | `hotel-booking-be` | `BUG-BE-22`, `BUG-BE-24` | [P2-BE-04](sprint-3-p2/P2-BE-04_HBV2-23.md) — Kích hoạt Redis Caching & Spring Internal Domain Events (@TransactionalEventListener + @Async) |
-| `[ ]` | **P2-BE-05** | [HBV2-24](https://kira-dev-freelancer.atlassian.net/browse/HBV2-24) | `Story` | `High` | `5` | `hotel-booking-be` | `BUG-BE-25`, `BUG-APP-02`, `BUG-APP-03` | [P2-BE-05](sprint-3-p2/P2-BE-05_HBV2-24.md) — Hoàn thiện API Admin Approval/Multi-Host, Payment Status Polling & Signed QR HMAC |
-| `[ ]` | **P2-FE-01** | [HBV2-25](https://kira-dev-freelancer.atlassian.net/browse/HBV2-25) | `Task` | `High` | `8` | `hotel-booking-fe` | `BUG-FE-04`, `BUG-FE-05`, `BUG-FE-06`, `BUG-FE-11`, `BUG-FE-12`, `BUG-FE-13`, `BUG-FE-15` | [P2-FE-01](sprint-3-p2/P2-FE-01_HBV2-25.md) — Migrate Web FE (từ base da49fa9) sang TypeScript strict, TanStack Query v5, RHF/Zod & Auth Queue |
-| `[ ]` | **P2-APP-01** | [HBV2-26](https://kira-dev-freelancer.atlassian.net/browse/HBV2-26) | `Task` | `High` | `8` | `hotel-booking-app` | `BUG-APP-01`, `BUG-APP-09`, `BUG-APP-11`, `BUG-APP-12`, `BUG-APP-14` | [P2-APP-01](sprint-3-p2/P2-APP-01_HBV2-26.md) — Refactor Flutter sang Feature-first, Riverpod/Bloc, Dio Singleton Queue & Cấu hình iOS/Android |
+| `[x]` | **P2-BE-01** | [HBV2-20](https://kira-dev-freelancer.atlassian.net/browse/HBV2-20) | `Story` | `High` | `8` | `hotel-booking-be` | Nâng cấp v2.0 (SRS/Roadmap) | [P2-BE-01](sprint-3-p2/P2-BE-01_HBV2-20.md) — Xây dựng Module Voucher / Promotion (Platform & Accommodation + Atomic Quota) |
+| `[x]` | **P2-BE-02** | [HBV2-21](https://kira-dev-freelancer.atlassian.net/browse/HBV2-21) | `Story` | `Medium` | `5` | `hotel-booking-be` | Nâng cấp v2.0 (SRS/Roadmap) | [P2-BE-02](sprint-3-p2/P2-BE-02_HBV2-21.md) — Xây dựng Module Notification History (DB + FCM + API Read/Unread) |
+| `[x]` | **P2-BE-03** | [HBV2-22](https://kira-dev-freelancer.atlassian.net/browse/HBV2-22) | `Story` | `High` | `5` | `hotel-booking-be` | `BUG-BE-20` | [P2-BE-03](sprint-3-p2/P2-BE-03_HBV2-22.md) — Xây dựng Immutable Audit Log (V4) & Chuẩn hóa Soft Delete (deletedAt/deletedBy) |
+| `[x]` | **P2-BE-04** | [HBV2-23](https://kira-dev-freelancer.atlassian.net/browse/HBV2-23) | `Task` | `High` | `5` | `hotel-booking-be` | `BUG-BE-22`, `BUG-BE-24` | [P2-BE-04](sprint-3-p2/P2-BE-04_HBV2-23.md) — Kích hoạt Redis Caching & Spring Internal Domain Events (@TransactionalEventListener + @Async) |
+| `[x]` | **P2-BE-05** | [HBV2-24](https://kira-dev-freelancer.atlassian.net/browse/HBV2-24) | `Story` | `High` | `5` | `hotel-booking-be` | `BUG-BE-25`, `BUG-APP-02`, `BUG-APP-03` | [P2-BE-05](sprint-3-p2/P2-BE-05_HBV2-24.md) — Hoàn thiện API Admin Approval/Multi-Host, Payment Status Polling & Signed QR HMAC |
+| `[x]` | **P2-FE-01** | [HBV2-25](https://kira-dev-freelancer.atlassian.net/browse/HBV2-25) | `Task` | `High` | `8` | `hotel-booking-fe` | `BUG-FE-04`, `BUG-FE-05`, `BUG-FE-06`, `BUG-FE-11`, `BUG-FE-12`, `BUG-FE-13`, `BUG-FE-15` | [P2-FE-01](sprint-3-p2/P2-FE-01_HBV2-25.md) — Migrate Web FE (từ base da49fa9) sang TypeScript strict, TanStack Query v5, RHF/Zod & Auth Queue |
+| `[x]` | **P2-APP-01** | [HBV2-26](https://kira-dev-freelancer.atlassian.net/browse/HBV2-26) | `Task` | `High` | `8` | `hotel-booking-app` | `BUG-APP-01`, `BUG-APP-09`, `BUG-APP-11`, `BUG-APP-12`, `BUG-APP-14` | [P2-APP-01](sprint-3-p2/P2-APP-01_HBV2-26.md) — Refactor Flutter sang Feature-first, Riverpod/Bloc, Dio Singleton Queue & Cấu hình iOS/Android |
 
 ---
 
