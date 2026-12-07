@@ -1,0 +1,17 @@
+# Environment & Secrets (Zero-Secret Policy)
+.env
+.env.*
+!.env.example
+secrets/
+*.pem
+*.key
+
+# Runtime artifacts & local backups
+backups/
+logs/
+
+# OS / IDE
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
