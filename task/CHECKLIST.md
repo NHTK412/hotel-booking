@@ -12,9 +12,9 @@
 | **Sprint 4 — P2: Multi-Role Web Portal & Mobile Customer Flows** | [HBV2-3](https://kira-dev-freelancer.atlassian.net/browse/HBV2-3) | `7` | `50 SP` | `7 / 7 (DONE)` |
 | **Sprint 5 — P3: Testcontainers (>=75%), Observability & CI/CD** | [HBV2-4](https://kira-dev-freelancer.atlassian.net/browse/HBV2-4) | `4` | `26 SP` | `4 / 4 (DONE)` |
 | **Sprint 6 — P4: Chuyển đổi Cổng Thanh toán (ZaloPay → VNPay)** | [HBV2-38](https://kira-dev-freelancer.atlassian.net/browse/HBV2-38) | `2` | `8 SP` | `2 / 2 (DONE)` |
-| **Sprint 7 — P4: Hệ thống Ví Nội Bộ (Customer & Accommodation Wallet)** | [HBV2-38](https://kira-dev-freelancer.atlassian.net/browse/HBV2-38) | `2` | `13 SP` | `0 / 2 (TODO)` |
+| **Sprint 7 — P4: Hệ thống Ví Nội Bộ (Customer & Accommodation Wallet)** | [HBV2-38](https://kira-dev-freelancer.atlassian.net/browse/HBV2-38) | `2` | `13 SP` | `2 / 2 (DONE)` |
 | **Sprint 8 — P4: Đặt Phòng Tại Quầy (Walk-in PMS-lite) & Phản Hồi QR Nội Bộ** | [HBV2-38](https://kira-dev-freelancer.atlassian.net/browse/HBV2-38) | `3` | `15 SP` | `0 / 3 (TODO)` |
-| **TỔNG CỘNG** | **P0 → P4** | **40 tasks** | **245 SP** | **`35 / 40` (87.5%)** |
+| **TỔNG CỘNG** | **P0 → P4** | **40 tasks** | **245 SP** | **`37 / 40` (92.5%)** |
 
 ---
 
@@ -99,8 +99,8 @@
 
 | Trạng thái | Mã Task | Jira | Loại | Priority | SP | Thành phần | Subtasks | Chi tiết |
 | :---: | :---: | :---: | :---: | :---: | :---: | :--- | :--- | :--- |
-| `[ ]` | **P4-03** | [HBV2-46](https://kira-dev-freelancer.atlassian.net/browse/HBV2-46) | `Task` | `Highest` | `8` | `hotel-booking-be` | `HBV2-47`, `HBV2-48`, `HBV2-49`, `HBV2-50` | [P4-03](sprint-7-p4/P4-03_HBV2-46.md) — Backend: Sổ cái Ví Nội Bộ (Double-Entry Ledger), Escrow Settlement & Hoàn Tiền Tức Thì |
-| `[ ]` | **P4-04** | [HBV2-51](https://kira-dev-freelancer.atlassian.net/browse/HBV2-51) | `Task` | `High` | `5` | `hotel-booking-fe`, `hotel-booking-app` | `HBV2-52`, `HBV2-53`, `HBV2-54` | [P4-04](sprint-7-p4/P4-04_HBV2-51.md) — Web Portal & Mobile App: Giao diện Ví, Lịch sử Sổ cái & Duyệt Rút Tiền |
+| `[x]` | **P4-03** | [HBV2-46](https://kira-dev-freelancer.atlassian.net/browse/HBV2-46) | `Task` | `Highest` | `8` | `hotel-booking-be` | `HBV2-47`, `HBV2-48`, `HBV2-49`, `HBV2-50` | [P4-03](sprint-7-p4/P4-03_HBV2-46.md) — Backend: Sổ cái Ví Nội Bộ (Double-Entry Ledger), Escrow Settlement & Hoàn Tiền Tức Thì |
+| `[x]` | **P4-04** | [HBV2-51](https://kira-dev-freelancer.atlassian.net/browse/HBV2-51) | `Task` | `High` | `5` | `hotel-booking-fe`, `hotel-booking-app` | `HBV2-52`, `HBV2-53`, `HBV2-54` | [P4-04](sprint-7-p4/P4-04_HBV2-51.md) — Web Portal & Mobile App: Giao diện Ví, Lịch sử Sổ cái & Duyệt Rút Tiền |
 
 ---
 
