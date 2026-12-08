@@ -13,8 +13,8 @@
 | **Sprint 5 — P3: Testcontainers (>=75%), Observability & CI/CD** | [HBV2-4](https://kira-dev-freelancer.atlassian.net/browse/HBV2-4) | `4` | `26 SP` | `4 / 4 (DONE)` |
 | **Sprint 6 — P4: Chuyển đổi Cổng Thanh toán (ZaloPay → VNPay)** | [HBV2-38](https://kira-dev-freelancer.atlassian.net/browse/HBV2-38) | `2` | `8 SP` | `2 / 2 (DONE)` |
 | **Sprint 7 — P4: Hệ thống Ví Nội Bộ (Customer & Accommodation Wallet)** | [HBV2-38](https://kira-dev-freelancer.atlassian.net/browse/HBV2-38) | `2` | `13 SP` | `2 / 2 (DONE)` |
-| **Sprint 8 — P4: Đặt Phòng Tại Quầy (Walk-in PMS-lite) & Phản Hồi QR Nội Bộ** | [HBV2-38](https://kira-dev-freelancer.atlassian.net/browse/HBV2-38) | `3` | `15 SP` | `0 / 3 (TODO)` |
-| **TỔNG CỘNG** | **P0 → P4** | **40 tasks** | **245 SP** | **`37 / 40` (92.5%)** |
+| **Sprint 8 — P4: Đặt Phòng Tại Quầy (Walk-in PMS-lite) & Phản Hồi QR Nội Bộ** | [HBV2-38](https://kira-dev-freelancer.atlassian.net/browse/HBV2-38) | `3` | `15 SP` | `3 / 3 (DONE)` |
+| **TỔNG CỘNG** | **P0 → P4** | **40 tasks** | **245 SP** | **`40 / 40` (100%)** |
 
 ---
 
@@ -108,6 +108,6 @@
 
 | Trạng thái | Mã Task | Jira | Loại | Priority | SP | Thành phần | Subtasks | Chi tiết |
 | :---: | :---: | :---: | :---: | :---: | :---: | :--- | :--- | :--- |
-| `[ ]` | **P4-05** | [HBV2-55](https://kira-dev-freelancer.atlassian.net/browse/HBV2-55) | `Task` | `Highest` | `5` | `hotel-booking-be` | `HBV2-56`, `HBV2-57`, `HBV2-58` | [P4-05](sprint-8-p4/P4-05_HBV2-55.md) — Backend: Đặt Phòng Tại Quầy (Walk-in Booking) & Thanh Toán Tiền Mặt / VNPay QR |
-| `[ ]` | **P4-06** | [HBV2-59](https://kira-dev-freelancer.atlassian.net/browse/HBV2-59) | `Task` | `High` | `5` | `hotel-booking-be` | `HBV2-60`, `HBV2-61`, `HBV2-62` | [P4-06](sprint-8-p4/P4-06_HBV2-59.md) — Backend: Mã QR Phản Hồi Nội Bộ Sau Checkout (Phương Án A — Chống Đánh Giá Ảo) |
-| `[ ]` | **P4-07** | [HBV2-63](https://kira-dev-freelancer.atlassian.net/browse/HBV2-63) | `Task` | `High` | `5` | `hotel-booking-fe` | `HBV2-64`, `HBV2-65`, `HBV2-66` | [P4-07](sprint-8-p4/P4-07_HBV2-63.md) — Web Portal: Giao Diện Lễ Tân Tạo Đơn Tại Quầy, Mã QR VNPay & Bảng Phản Hồi Nội Bộ |
+| `[x]` | **P4-05** | [HBV2-55](https://kira-dev-freelancer.atlassian.net/browse/HBV2-55) | `Task` | `Highest` | `5` | `hotel-booking-be` | `HBV2-56`, `HBV2-57`, `HBV2-58` | [P4-05](sprint-8-p4/P4-05_HBV2-55.md) — Backend: Đặt Phòng Tại Quầy (Walk-in Booking) & Thanh Toán Tiền Mặt / VNPay QR |
+| `[x]` | **P4-06** | [HBV2-59](https://kira-dev-freelancer.atlassian.net/browse/HBV2-59) | `Task` | `High` | `5` | `hotel-booking-be` | `HBV2-60`, `HBV2-61`, `HBV2-62` | [P4-06](sprint-8-p4/P4-06_HBV2-59.md) — Backend: Mã QR Phản Hồi Nội Bộ Sau Checkout (Phương Án A — Chống Đánh Giá Ảo) |
+| `[x]` | **P4-07** | [HBV2-63](https://kira-dev-freelancer.atlassian.net/browse/HBV2-63) | `Task` | `High` | `5` | `hotel-booking-fe` | `HBV2-64`, `HBV2-65`, `HBV2-66` | [P4-07](sprint-8-p4/P4-07_HBV2-63.md) — Web Portal: Giao Diện Lễ Tân Tạo Đơn Tại Quầy, Mã QR VNPay & Bảng Phản Hồi Nội Bộ |
